@@ -1,7 +1,7 @@
-Welcome to the onewayglass wiki!
+Welcome to the One Way Glass wiki!
 
 ## Navigate
 
-* Click here for recipes
-* Click here for mechanics
+* Click here for one-way glass recipes
+* Click here for glass tool recipes
 * Click here for add-ons
