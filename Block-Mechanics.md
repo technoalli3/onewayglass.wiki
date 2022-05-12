@@ -6,6 +6,9 @@ One-way glass blocks filter light completely. They prevent light from filtering 
 ## Reusable
 These aren't like that normal lousy glass that breaks when you mine it. It can be moved over and over and over again.
 
+### Important
+If your glass blocks aren't dropping, make sure you've downloaded the latest patch!
+
 ## Orientation
 One-glass blocks can be placed in all 6 directions:
 
